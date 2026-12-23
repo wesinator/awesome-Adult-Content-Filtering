@@ -5,6 +5,7 @@ For children, families, and adults.
 
 ### Safe browsers:
   - [SPIN Safe Browser](https://useboomerang.com/spin/)  |  [Manage SPIN](https://nationaledtech.com/portfolio/manage-spin-safe-browser/)
+  - [Kidsplorer](https://kidsplorer.com/) - Windows browser for ages 6–12 that opens guardian-approved sites. Other browsers and apps need separate controls.
 
 ### Mobile blockers:
   - [BlockSite](https://play.google.com/store/apps/details?id=co.blocksite)
